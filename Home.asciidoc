@@ -1,0 +1,4 @@
+[source,java]
+----
+go get -u -v github.com/kardianos/govendor
+----
